@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 允许相机将照片保存到应用的外部缓存目录中。这是 FileProvider 必需的配置。 -->
+    <external-cache-path name="my_images" path="."/>
+</paths>

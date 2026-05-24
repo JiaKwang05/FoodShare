@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "644111924274",
+    "project_id": "foodshare-f542f",
+    "storage_bucket": "foodshare-f542f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:644111924274:android:931437c64d903ebecf902b",
+        "android_client_info": {
+          "package_name": "com.example.foodshare"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD50PY71AvxYz5mS4Csc6V5ADXJxfQsYvk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
