@@ -22,19 +22,19 @@ This project is a demonstration app that combines Firebase-backed storage with a
 ## Screenshots
 
 ### Login Screen
-![Login screen](docs/screenshots/login.png)
+<img src="docs/screenshots/login.png" width="300" alt="Login screen" />
 
 ### Home Feed
-![Home screen](docs/screenshots/home.png)
+<img src="docs/screenshots/home.png" width="300" alt="Home screen" />
 
 ### Post Details
-![Post details](docs/screenshots/post-details.png)
+<img src="docs/screenshots/post-details.png" width="300" alt="Post details" />
 
 ### Map View
-![Map view](docs/screenshots/map-view.png)
+<img src="docs/screenshots/map-view.png" width="300" alt="Map view" />
 
 ### Chat Screen
-![Chat screen](docs/screenshots/chat.png)
+<img src="docs/screenshots/chat.png" width="300" alt="Chat screen" />
 
 ## Key Features
 
