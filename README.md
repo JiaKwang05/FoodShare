@@ -21,7 +21,8 @@ This project is a demonstration app that combines Firebase-backed storage with a
 
 ## Screenshots
 
-Add your app screenshots here to showcase the main user flows.
+### Login Screen
+![Login screen](docs/screenshots/login.png)
 
 ### Home Feed
 ![Home screen](docs/screenshots/home.png)
@@ -34,8 +35,6 @@ Add your app screenshots here to showcase the main user flows.
 
 ### Chat Screen
 ![Chat screen](docs/screenshots/chat.png)
-
-> Tip: Place your images in the `docs/screenshots/` folder and update the file names above when you add them.
 
 ## Key Features
 
